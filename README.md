@@ -18,7 +18,7 @@ On image:
 python detect.py --weights (your pt file) --conf 0.25 --img-size 640 --source inference/images/horses.jpg
 ```
 
-## for saving data into database
+### for saving data into database
 
 1. open Xampp and in that start apache and my sql
 2. Make batabase then table in that
